@@ -47,5 +47,5 @@ Unlike calculators requiring specific inputs, `backcalc` works with whatever you
 
 ### Resources
 
-- [Reference](./man/README.md): Descriptions of all exported functions, including usage, arguments, and return values.
-- [Articles](./vignettes/README.md): Examples demonstrating how to use the package.
+- [Reference](./reference/README.md): Descriptions of all exported functions, including usage, arguments, and return values.
+- [Articles](./articles/README.md): Examples demonstrating how to use the package.
