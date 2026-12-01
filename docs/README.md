@@ -2,14 +2,9 @@
 
 ## Reconstruct Missing Inferential Statistics
 
-`backcalc` provides functions to reconstruct key inferential statistics such as standard errors, confidence intervals, test statistics, and p-values from partial or incomplete summary information commonly reported in scientific literature. It also includes functions to calculate standardized effect sizes (Cohen's d, Hedges' g, Glass's delta) from various inputs.
-
-- [Overview](#overview)
-- [installation](#installation)
-- [Usage](#usage)
-- [Citation](#citation)
-
-------------------------------------------------------------------------
+[![Minimal R Version](https://img.shields.io/badge/R%3E%3D-3.6.2-blue?style=for-the-badge)](https://cran.r-project.org/)
+[![GitHub Release](https://img.shields.io/github/v/release/cwendorf/backcalc?style=for-the-badge)](https://github.com/cwendorf/backcalc/releases/latest)
+[![Project Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)](https://www.repostatus.org/#active)
 
 ### Overview
 
