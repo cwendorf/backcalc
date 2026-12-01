@@ -4,11 +4,16 @@
 
 This section contains articles for `backcalc`. They walk through reconstructing means, ANOVA results, nonparametric statistics, correlations, and regression coefficients from examples and published data.
 
+- [General Background](#general-background)
 - [Means and Analysis of Variance](#means-and-analysis-of-variance)
 - [Nonparametric Statistics](#nonparametric-statistics)
 - [Correlation and Regression](#correlation-and-regression)
 
 ---
+
+### General Background
+
+- [Introduction](./Introduction.md): An intro to the primary uses of `backcalc`.
 
 ### Means and Analysis of Variance
 

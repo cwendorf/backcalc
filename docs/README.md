@@ -1,51 +1,43 @@
-# [`backcalc`](https://github.com/cwendorf/backcalc/)
+# [`backcalc`](https://github.com/cwendorf/backcalc)
 
-## Introduction
+## Reconstruct Missing Inferential Statistics
 
 `backcalc` provides functions to reconstruct key inferential statistics such as standard errors, confidence intervals, test statistics, and p-values from partial or incomplete summary information commonly reported in scientific literature. It also includes functions to calculate standardized effect sizes (Cohen's d, Hedges' g, Glass's delta) from various inputs.
 
 - [Overview](#overview)
-- [The Challenge](#the-challenge)
-- [The Solution](#the-solution)
-- [Resources](#resources)
+- [installation](#installation)
+- [Usage](#usage)
+- [Citation](#citation)
 
 ------------------------------------------------------------------------
 
 ### Overview
 
-Scientific articles rarely report complete inferential statistics. For example, you might find:
+`backcalc` is an R package designed to help researchers and students reconstruct key inferential statistics — such as standard errors, confidence intervals, test statistics, and p-values — from partial or incomplete summary data commonly found in scientific literature. Supporting various data types and designs, including single- and two-sample (independent or paired) tests with z or t distributions, it offers tailored functions for means, medians, correlations, regression coefficients, proportions, and ratio measures.
 
-- Means and *n*, but no standard errors or confidence intervals
-- *p*-values and sample sizes, but no test statistics or effect sizes  
-- Confidence intervals, but no standard errors for meta-analysis
-- *p* < .05, with no exact values
-- Graphs with error bars, but limited numerical summaries
-- ANOVA *F* and *p***, but no effect sizes or confidence intervals
+### Installation
 
-This makes it difficult to:
-- Conduct meta-analyses requiring SE or CI
-- Verify reported statistics for errors
-- Teach students statistical relationships
-- Extract effect sizes from older literature
+This package is not currently available on CRAN. It can be installed directly from GitHub:
 
-### The Solution
+``` r
+if (!requireNamespace("remotes", quietly = TRUE)) install.packages("remotes")
+remotes::install_github("cwendorf/backcalc")
+library(backcalc)
+```
 
-`backcalc` reconstructs missing statistics from whatever information is available. It leverages mathematical relationships between statistics to back-calculate what's missing.
+If you prefer not to install the package, you can load the current functions directly:
 
-Unlike calculators requiring specific inputs, `backcalc` works with whatever you have. In analyzing means, for example, you can input combinations such as:
-- Mean + SE + n
-- Mean + CI + df
-- Mean + *p* + df  
-- Mean + *t* + SE
-- Any other valid combination
+```r
+source("https://raw.githubusercontent.com/cwendorf/backcalc/main/source-backcalc.R")
+```
 
-`backcalc` is transparent about approximations. When exact reconstruction isn't possible, it clearly notes:
-- Which values were approximated
-- What assumptions were made
-- Why certain inferences are uncertain
-- What information is missing
+### Usage
 
-### Resources
+This package includes the following documentation:
 
 - [Reference](./reference/README.md): Descriptions of all exported functions, including usage, arguments, and return values.
 - [Articles](./articles/README.md): Examples demonstrating how to use the package.
+
+### Citation
+
+Wendorf, C.A. (2025). *backcalc: Reconstruct missing inferential statistics* [R Package]. [https://github.com/cwendorf/backcalc](https://github.com/cwendorf/backcalc)
