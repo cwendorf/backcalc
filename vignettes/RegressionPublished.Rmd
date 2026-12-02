@@ -4,9 +4,9 @@ output:
   github_document:
     preserve_yaml: FALSE
 vignette: >
-  %\\VignetteIndexEntry{Regression Published Cases}
-  %\\VignetteEngine{knitr::rmarkdown}
-  %\\VignetteEncoding{UTF-8}
+  %\VignetteIndexEntry{Regression Published Cases}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
 ---
 
 ```{r, include=FALSE}
@@ -61,4 +61,3 @@ backcalc_multreg(
 ```
 
 Interpretation: The evidence pattern indicates several predictors with clearer support and one weaker effect, supporting the claim that attainment is jointly determined but unequally weighted across predictors.
-

@@ -4,9 +4,9 @@ output:
   github_document:
     preserve_yaml: FALSE
 vignette: >
-  %\\VignetteIndexEntry{Medians Published Cases}
-  %\\VignetteEngine{knitr::rmarkdown}
-  %\\VignetteEncoding{UTF-8}
+  %\VignetteIndexEntry{Medians Published Cases}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
 ---
 
 ```{r, include=FALSE}
@@ -87,4 +87,3 @@ backcalc_medians(mdn = c(15, 9), mad = c(4, 5), n = c(26, 24))
 ```
 
 Interpretation: The sizable median gap, despite group variability, indicates a meaningful condition difference consistent with delay-of-gratification accounts of self-control.
-

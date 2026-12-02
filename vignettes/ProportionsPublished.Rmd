@@ -4,9 +4,9 @@ output:
   github_document:
     preserve_yaml: FALSE
 vignette: >
-  %\\VignetteIndexEntry{Proportions Published Cases}
-  %\\VignetteEngine{knitr::rmarkdown}
-  %\\VignetteEncoding{UTF-8}
+  %\VignetteIndexEntry{Proportions Published Cases}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
 ---
 
 ```{r, include=FALSE}
@@ -69,4 +69,3 @@ backcalc_props(x = c(11, 4), n = c(13, 13))
 ```
 
 Interpretation: The substantial proportion gap indicates a strong directional effect, substantiating the bystander-effect claim that shared responsibility diffuses intervention.
-

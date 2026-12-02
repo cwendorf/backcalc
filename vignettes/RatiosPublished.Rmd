@@ -4,9 +4,9 @@ output:
   github_document:
     preserve_yaml: FALSE
 vignette: >
-  %\\VignetteIndexEntry{Ratios Published Cases}
-  %\\VignetteEngine{knitr::rmarkdown}
-  %\\VignetteEncoding{UTF-8}
+  %\VignetteIndexEntry{Ratios Published Cases}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
 ---
 
 ```{r, include=FALSE}
@@ -69,4 +69,3 @@ backcalc_ratios(ratio = c(1.61, 1.27), ci = c(1.08, 1.79), df = 30)
 ```
 
 Interpretation: The comparison of ratios, together with interval-based uncertainty, supports a positive contextual shift consistent with generalization accounts of transfer strength.
-

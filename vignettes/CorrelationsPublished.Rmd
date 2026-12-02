@@ -4,9 +4,9 @@ output:
   github_document:
     preserve_yaml: FALSE
 vignette: >
-  %\\VignetteIndexEntry{Correlations Published Cases}
-  %\\VignetteEngine{knitr::rmarkdown}
-  %\\VignetteEncoding{UTF-8}
+  %\VignetteIndexEntry{Correlations Published Cases}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
 ---
 
 ```{r, include=FALSE}
@@ -69,4 +69,3 @@ backcalc_corrs(r = c(0.46, 0.20), n = c(40, 38))
 ```
 
 Interpretation: The correlation decreases across contexts, and the reconstructed difference supports attenuation, aligning with accounts that social setting weakens expected trait-behavior coupling.
-

@@ -4,9 +4,9 @@ output:
   github_document:
     preserve_yaml: FALSE
 vignette: >
-  %\\VignetteIndexEntry{ANOVA Published Cases}
-  %\\VignetteEngine{knitr::rmarkdown}
-  %\\VignetteEncoding{UTF-8}
+  %\VignetteIndexEntry{ANOVA Published Cases}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
 ---
 
 ```{r, include=FALSE}
@@ -69,4 +69,3 @@ backcalc_anova(F = 3.55, df1 = 2, df2 = 84, design = "mixed")
 ```
 
 Interpretation: The mixed-design result indicates systematic condition differences, aligning with social-impact models of group presence and size effects.
-

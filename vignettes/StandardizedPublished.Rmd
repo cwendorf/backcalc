@@ -4,9 +4,9 @@ output:
   github_document:
     preserve_yaml: FALSE
 vignette: >
-  %\\VignetteIndexEntry{Standardized Mean Differences Published Cases}
-  %\\VignetteEngine{knitr::rmarkdown}
-  %\\VignetteEncoding{UTF-8}
+  %\VignetteIndexEntry{Standardized Mean Differences Published Cases}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
 ---
 
 ```{r, include=FALSE}
@@ -69,4 +69,3 @@ backcalc_standard(m = c(38.2, 61.5), sd = c(20.4, 27.6), n = c(18, 18), type = "
 ```
 
 Interpretation: The standardized contrast is substantial, supporting bystander-effect mechanisms in which social context alters urgency and helping latency.
-
