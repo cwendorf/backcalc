@@ -30,7 +30,6 @@ source("https://raw.githubusercontent.com/cwendorf/backcalc/main/source-backcalc
 
 This package includes the following documentation:
 
-- [Introduction](./docs/README.md): A quick overview and summary of the package.
 - [Reference](./docs/reference/README.md): Descriptions of all exported functions, including usage, arguments, and return values.
 - [Articles](./docs/articles/README.md): Examples demonstrating how to use the package.
 
